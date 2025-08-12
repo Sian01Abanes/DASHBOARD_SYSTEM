@@ -1,0 +1,127 @@
+body {
+    background: #e9f0fe;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.user-container {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 220px;
+    background: #16a3a3;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 0;
+}
+.sidebar-profile {
+    padding: 32px 0 16px 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    letter-spacing: 0.5px;
+}
+.profile-name {
+    color: #fff;
+}
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+}
+.nav-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    text-align: left;
+    padding: 12px 24px;
+    font-size: 1em;
+    border-radius: 8px 0 0 8px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    outline: none;
+}
+.nav-btn.active, .nav-btn:hover {
+    background: #128080;
+    color: #fff;
+}
+.main-content {
+    flex: 1;
+    padding: 32px 24px 24px 24px;
+    background: #e9f0fe;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.topbar {
+    background: #f7fafd;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    padding: 18px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(22,163,163,0.04);
+}
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.icon {
+    width: 22px;
+    height: 22px;
+    display: inline-block;
+    background-size: cover;
+    opacity: 0.8;
+    margin-right: 2px;
+}
+.icon.gear {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/2099/2099058.png');
+}
+.icon.bell {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/1827/1827392.png');
+}
+.profile-pic-small {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #16a3a3;
+    background: #fff;
+    object-fit: cover;
+}
+.logout-btn {
+    background: #16a3a3;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.logout-btn:hover {
+    background: #128080;
+}
+.panel-content {
+    display: none;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 8px rgba(22,163,163,0.04);
+    padding: 32px 36px;
+    flex: 1;
+    min-height: 500px;
+}
+.panel-content.active {
+    display: block;
+}
+.dashboard-welcome, .grades-placeholder, .tests-placeholder, .message-placeholder, .account-placeholder {
+    margin-top: 18px;
+    color: #16a3a3;
+    font-size: 1.1em;
+}

@@ -1,0 +1,103 @@
+/* Color palette and design for Login/Register UI */
+:root {
+    --dashboard-bg: #e6eaff;
+    --sidebar-bg: #1ca08a;
+    --primary: #1ca08a;
+    --primary-dark: #16806e;
+    --accent: #2e5bff;
+    --text-main: #22223b;
+    --text-muted: #8d99ae;
+    --card-bg: #fff;
+    --input-bg: #f4f6fb;
+    --btn-dashboard: #1ca08a;
+    --btn-dashboard-hover: #16806e;
+    --btn-request: #2e5bff;
+}
+
+body, .bg-dashboard {
+    background: var(--dashboard-bg) !important;
+}
+
+.login-card, .register-card {
+    background: var(--card-bg);
+    border-radius: 1.2rem;
+    border: none;
+}
+
+.text-dashboard {
+    color: var(--primary) !important;
+}
+
+.btn-dashboard {
+    background: var(--btn-dashboard);
+    color: #fff;
+    border: none;
+    border-radius: 0.7rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+.btn-dashboard:hover {
+    background: var(--btn-dashboard-hover);
+}
+
+.btn-outline-light {
+    background: var(--input-bg);
+    color: var(--text-main);
+    border: 1px solid #e0e0e0;
+    border-radius: 0.7rem;
+    font-weight: 500;
+}
+.btn-outline-light:hover {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+
+.google-btn img {
+    vertical-align: middle;
+    margin-bottom: 2px;
+}
+
+.form-control {
+    background: var(--input-bg);
+    border-radius: 0.6rem;
+    border: 1px solid #e0e0e0;
+    color: var(--text-main);
+}
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(28,160,138,0.1);
+}
+
+.form-label, .form-check-label {
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.card {
+    box-shadow: 0 4px 24px 0 rgba(44, 62, 80, 0.08);
+}
+
+a.text-dashboard {
+    color: var(--primary);
+    text-decoration: none;
+}
+a.text-dashboard:hover {
+    text-decoration: underline;
+}
+
+/* Register card min height for vertical alignment */
+.register-card .card-body {
+    min-height: 500px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+    .card-body {
+        padding: 2rem 1rem;
+    }
+}
